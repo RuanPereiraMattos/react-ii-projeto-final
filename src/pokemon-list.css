@@ -1,0 +1,14 @@
+.pokemon-list {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.buttons-mais {
+    display: flex;
+    justify-content: center;
+}
+
+.btn-mais {
+    margin: 10px;
+    padding: 10px;
+}
